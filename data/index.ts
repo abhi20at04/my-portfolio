@@ -79,7 +79,7 @@ export const projects = [
     des: "Impressive application with sleek UI to build your resume in minutes.",
     img: "/resume_builder.png",
     iconLists: ["/re.svg", "/mui.png", "/mongo.svg", "/ex.svg", "node.svg"],
-    link: "https://frontend-resume-builder-gy3ua8dpa-abhi20at04s-projects.vercel.app/",
+    link: "https://frontend-resume-builder-two.vercel.app/",
     liveorcode: true,
   },
   {
@@ -88,7 +88,7 @@ export const projects = [
     des: "Manage all your daily tasks at one place, with progress tracker",
     img: "/TODO.svg",
     iconLists: ["/re.svg", "/tail.svg", "/mongo.svg", "/ex.svg", "node.svg"],
-    link: "https://task-manager-frontend-h7q0s3hp4-abhi20at04s-projects.vercel.app/",
+    link: "https://task-manager-frontend-wine-rho.vercel.app/",
     liveorcode: true,
   },
   {
@@ -97,9 +97,19 @@ export const projects = [
     des: "An API-based project that provides weather information for any city.",
     img: "/cloud.svg",
     iconLists: ["/re.svg", "/tail.svg", "/ex.svg"],
-    link: "",
+    link: "https://github.com/abhi20at04/weather-app",
     liveorcode: false,
   },
+  {
+    id: 4,
+    title: "URL Shortener",
+    des: "Shorten long URLs into shareable short links.",
+    img: "/p2.svg",
+    iconLists: ["/re.svg", "/ex.svg"],
+    link: "https://url-shortener-r91c.onrender.com/",
+    liveorcode: true,
+  },
+  }
 
   // {
   //   id: 3,
