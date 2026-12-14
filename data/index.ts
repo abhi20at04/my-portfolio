@@ -109,7 +109,6 @@ export const projects = [
     link: "https://url-shortener-r91c.onrender.com/",
     liveorcode: true,
   },
-  }
 
   // {
   //   id: 3,
